@@ -1,5 +1,13 @@
 # Dependencies
 
+## Conda environment
+You can create a conda environment with all dependencies with command like this (suppose mamba already installed):
+
+```bash
+mamba create -n imput2t -c conda-forge -c bioconda numpy scikit-learn pysam snakemake ragtag minimap2 samtools agc python
+```
+
+
 ## Required on `PATH`
 
 | Tool | Recommended version | Used for |
