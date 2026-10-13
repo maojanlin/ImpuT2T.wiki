@@ -2,5 +2,6 @@
 * [[Dependencies]]
 * [[Reference-data]]
 * [[Configuration]]
+* [[Installation-and-demo]]
 * [[Running]]
 * [[Outputs]]
